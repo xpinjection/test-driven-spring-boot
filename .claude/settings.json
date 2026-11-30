@@ -43,5 +43,8 @@
     ]
   },
   "showClearContextOnPlanAccept": true,
-  "showThinkingSummaries": true
+  "showThinkingSummaries": true,
+  "enabledPlugins": {
+    "mattpocock-skills@claude-plugins-official": true
+  }
 }
